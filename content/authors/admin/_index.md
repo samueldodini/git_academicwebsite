@@ -24,7 +24,7 @@ name: Samuel Dodini
 organizations:
 - name: Federal Reserve Bank of Dallas; CESifo; IZA
   url: ""
-role: Senior Research Economist
+role: Principal Research Economist
 social:
 - icon: envelope
   icon_pack: fas

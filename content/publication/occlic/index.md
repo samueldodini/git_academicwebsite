@@ -7,7 +7,7 @@ featured: true
 explainer:
   video: occupational-licensing.mp4
   captions: occupational-licensing.en.vtt
-  poster: occupational-licensing-poster.jpg
+  poster: the-job-you-didnt-take-poster.jpg
 image:
   caption: ''
   focal_point: ""
