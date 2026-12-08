@@ -9,6 +9,10 @@ authors:
 date: "2023-11-09T00:00:00Z"
 doi: ""
 featured: false
+explainer:
+  video: snap-work.mp4
+  captions: snap-work.en.vtt
+  poster: after-the-groceries-are-gone-poster.jpg
 image:
   caption: ""
   focal_point: ""
